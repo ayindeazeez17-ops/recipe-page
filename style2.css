@@ -1,0 +1,93 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.container {
+  padding: 30px;
+}
+
+.img {
+  width: 100%;
+}
+
+.heading {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 800;
+  font-size: 40px;
+}
+
+.description {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: hsl(30, 10%, 34%);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.preparation {
+  background-color: hsl(332, 51%, 94%);
+  border-radius: 15px;
+  margin: 30px;
+  padding: 20px 30px 20px 30px;
+}
+
+.preparation-heading {
+  padding-bottom: 20px;
+  color: hsl(332, 51%, 32%);
+}
+
+li {
+  padding-bottom: 20px;
+}
+
+.list {
+  list-style-type: disc;
+  list-style-position: inside;
+}
+
+.ingredients {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: 800;
+  color: hsl(332, 51%, 32%);
+  margin-left: 30px;
+}
+
+.ingredients-heading {
+  padding-bottom: 20px;
+}
+
+.ingredients-list-item {
+  color: hsl(30, 10%, 40%);
+}
+
+.instructions {
+  color: hsl(332, 51%, 32%);
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.ordered-list {
+  font-family: cursive;
+  color: hsl(30, 10%, 34%);
+  margin-left: 30px;
+  list-style-position: inside;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  color: hsl(14, 45%, 36%);
+}
+
+tr,
+td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid green;
+}
+
+.nutrition-info {
+  margin: 15px;
+  color: hsl(14, 45%, 36%);
+}
